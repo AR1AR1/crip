@@ -1,0 +1,12 @@
+{
+  "name": "crip-phase-1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRIP car rental investment platform — interactive Phase 1 frontend",
+  "scripts": {
+    "dev": "node scripts/serve.cjs",
+    "start": "node scripts/serve.cjs",
+    "check": "node --check dist/app.js && node --check dist/intro.js && node --check scripts/serve.cjs"
+  },
+  "engines": { "node": ">=18" }
+}
